@@ -26,7 +26,9 @@ Three families, all self-hosted from `public/fonts/`, declared in [`src/componen
 | `fontFamilies.sans` | `"IBM Plex Sans", Trebuchet MS` | woff2 + ttf @ 300, 400, 400-italic, 500 |
 | `fontFamilies.mono` | `"IBM Plex Mono", Lucida Sans Typewriter` | woff2 + ttf @ 400, 400-italic, 500 |
 
-**⚠️ Krana Fat is the single biggest unknown for a reskin.** It is the Finnish Green Party's display typeface, shipped here as `.otf` only (no woff2, no subsetting, no `unicode-range`) and used for every `h1`/`h2` at weight 1000. Two questions to resolve before committing to a type direction: whether the licence covers a redesigned site, and whether you keep it at all. It is also the one real performance liability in an otherwise fast site — an unsubsetted OTF for display text.
+**Krana Fat is the open question for a reskin.** It is the Finnish Green Party's display typeface, shipped here as `.otf` only (no woff2, no subsetting, no `unicode-range`) and used for every `h1`/`h2` at weight 1000. It is also the one real performance liability in an otherwise fast site — an unsubsetted OTF for display text.
+
+Lauri has already drafted a replacement on an unmerged branch — see [Prior art](#prior-art-an-unmerged-rebrand-draft) below. Read that before settling a type direction.
 
 `fontWeights`: `light: 300`, `regular: 400`, `medium: 500`, `black: 1000`.
 
@@ -138,6 +140,38 @@ Language switching is deliberately library-free: links carrying `switchToLang` r
 ## Tags — 31
 
 Barrel at `src/content/tags.ts` re-exporting one file per tag from `src/content/tags/`, each with `id` + `names: {fi, sv, en}`. Single source of truth; drives the 31 category pages per locale. Unknown tag ids fail silently by design.
+
+## Prior art: an unmerged rebrand draft
+
+`upstream/feat/visual-rebrand-draft` — 9 commits by Lauri on **2026-07-17**, never merged, 77 files. Not part of the baseline (the baseline is `main`), but it is the most important context for this redesign: he has already worked out a direction, and it resolves two of the three open questions above.
+
+```bash
+git fetch upstream feat/visual-rebrand-draft
+git diff main...FETCH_HEAD -- src/lib/styles.ts
+```
+
+What it changes:
+
+| | Baseline (`main`) | Draft |
+|---|---|---|
+| Heading font | `Krana Fat` (party `.otf`) | **`Big Shoulders Display`** — open-source Google font |
+| `fontWeights.black` | 1000 | 900 (that font's heaviest) |
+| Dark-block colour | `evening` teal `rgb(0,98,114)` | **`forestGreen` `rgb(22,62,53)`** + `forestGreen70` |
+| Accent | `peach` | `white` nav links, `sky` `#bbdde6` accent |
+| `HEADER_SIZE` | `3.75rem` (60px) | `5rem` (80px) — fits the two-line wordmark |
+| Line-height | absolute rem | **unitless** — `1.2`, or `1.5` on `<p>` sizes |
+| `typographics.body` | `fontSizes[1.125]` | `fontSizes[1.25]` |
+| `typographics.h1` | `fontSizes[3.75]` | `fontSizes[3]` |
+
+It also introduces a **`NameLogo.astro`** component: the "Lauri Lavanti" wordmark as a reusable shape — Big Shoulders Display Black, uppercase via `text-transform` (so the accessible name is unaffected), `rotate(-10deg) skew(-10deg)` applied once to the whole two-line block, at two sizes (24px nav, 48px hero h1). Plus a negative two-language party logo in the footer.
+
+Three things to take from it regardless of whether you keep the aesthetic:
+
+1. **The Krana Fat licensing problem is already solved** by moving to an open-source display face. That constraint need not block you.
+2. **The unitless line-height change is a WCAG fix, not taste.** WCAG 1.4.8 requires ≥1.5× paragraph line-spacing, and this repo *enforces it* via the Siteimprove `sia-r73` E2E check. Any new `fontSizes` entry consumed by a `<p>`-rendering component needs `1.5`, not `1.2`, or the E2E suite fails.
+3. `evening` is retained in the token file but consumed by nothing — deliberately kept, not dead code.
+
+The draft is 2.5 weeks older than the baseline commit and has diverged; treat it as a design reference, not a branch to merge blindly.
 
 ## Constraints inherited from the current system
 

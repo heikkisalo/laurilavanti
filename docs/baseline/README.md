@@ -36,7 +36,7 @@ npm run preview & node scripts/baseline/capture.mjs
 ## Three things worth knowing before you design
 
 1. **The redirect surface is bigger than the site.** 391 of 704 built pages exist only to redirect — including 103 pre-i18n Finnish URLs (`/blogi/*`, `/kategoria/*`). This is a decade of inbound links for a working politician. See [`seo.md`](./seo.md).
-2. **Krana Fat is unresolved.** The h1/h2 display face is the Green Party's, shipped as an unsubsetted `.otf`. Licensing for a redesigned site, and whether to keep it, should be settled early — it drives the whole type direction.
+2. **Lauri has already drafted a rebrand.** `upstream/feat/visual-rebrand-draft` — 9 commits from 2026-07-17, unmerged: a new open-source heading font, a `forestGreen` palette replacing the teal, a `NameLogo` wordmark component, and a WCAG-driven move to unitless line-heights. Read it before designing anything. See [design-system.md § Prior art](./design-system.md#prior-art-an-unmerged-rebrand-draft).
 3. **The single 1200px breakpoint is a rule, not an accident.** The repo's own spec forbids adding a second one. A restructure will collide with this; decide deliberately.
 
 ## Caveats
