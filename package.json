@@ -14,6 +14,8 @@
   "scripts": {
     "lint": "eslint src tests",
     "lint:fix": "npm run lint -- --fix",
+    "baseline:inventory": "node scripts/baseline/inventory.mjs",
+    "baseline:capture": "node scripts/baseline/capture.mjs",
     "check": "astro check",
     "dev": "astro dev",
     "build": "astro build",

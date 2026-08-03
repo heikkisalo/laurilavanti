@@ -1,0 +1,449 @@
+{
+  "baseUrl": "http://localhost:4321",
+  "captured": [
+    {
+      "file": "desktop/fi.jpg",
+      "status": 200,
+      "url": "/fi/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_about.jpg",
+      "status": 200,
+      "url": "/fi/about/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_contact.jpg",
+      "status": 200,
+      "url": "/fi/contact/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_blog.jpg",
+      "status": 200,
+      "url": "/fi/blog/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_blog_all.jpg",
+      "status": 200,
+      "url": "/fi/blog/all/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_newsletter.jpg",
+      "status": 200,
+      "url": "/fi/newsletter/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_privacy_policy.jpg",
+      "status": 200,
+      "url": "/fi/privacy-policy/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_recommendations.jpg",
+      "status": 200,
+      "url": "/fi/recommendations/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_blog_60.jpg",
+      "status": 200,
+      "url": "/fi/blog/60/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_blog_59.jpg",
+      "status": 200,
+      "url": "/fi/blog/59/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_category_artificial_intelligence.jpg",
+      "status": 200,
+      "url": "/fi/category/artificial-intelligence/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/fi_category_kirkkonummi.jpg",
+      "status": 200,
+      "url": "/fi/category/kirkkonummi/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv.jpg",
+      "status": 200,
+      "url": "/sv/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_about.jpg",
+      "status": 200,
+      "url": "/sv/about/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_contact.jpg",
+      "status": 200,
+      "url": "/sv/contact/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_blog.jpg",
+      "status": 200,
+      "url": "/sv/blog/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_blog_all.jpg",
+      "status": 200,
+      "url": "/sv/blog/all/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_newsletter.jpg",
+      "status": 200,
+      "url": "/sv/newsletter/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_privacy_policy.jpg",
+      "status": 200,
+      "url": "/sv/privacy-policy/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_recommendations.jpg",
+      "status": 200,
+      "url": "/sv/recommendations/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_blog_60.jpg",
+      "status": 200,
+      "url": "/sv/blog/60/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_blog_59.jpg",
+      "status": 200,
+      "url": "/sv/blog/59/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_category_artificial_intelligence.jpg",
+      "status": 200,
+      "url": "/sv/category/artificial-intelligence/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/sv_category_kirkkonummi.jpg",
+      "status": 200,
+      "url": "/sv/category/kirkkonummi/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en.jpg",
+      "status": 200,
+      "url": "/en/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_about.jpg",
+      "status": 200,
+      "url": "/en/about/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_contact.jpg",
+      "status": 200,
+      "url": "/en/contact/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_blog.jpg",
+      "status": 200,
+      "url": "/en/blog/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_blog_all.jpg",
+      "status": 200,
+      "url": "/en/blog/all/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_newsletter.jpg",
+      "status": 200,
+      "url": "/en/newsletter/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_privacy_policy.jpg",
+      "status": 200,
+      "url": "/en/privacy-policy/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_recommendations.jpg",
+      "status": 200,
+      "url": "/en/recommendations/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_blog_60.jpg",
+      "status": 200,
+      "url": "/en/blog/60/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_blog_59.jpg",
+      "status": 200,
+      "url": "/en/blog/59/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_category_artificial_intelligence.jpg",
+      "status": 200,
+      "url": "/en/category/artificial-intelligence/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/en_category_kirkkonummi.jpg",
+      "status": 200,
+      "url": "/en/category/kirkkonummi/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "desktop/does_not_exist.jpg",
+      "status": 404,
+      "url": "/does-not-exist/",
+      "viewport": "desktop"
+    },
+    {
+      "file": "mobile/fi.jpg",
+      "status": 200,
+      "url": "/fi/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_about.jpg",
+      "status": 200,
+      "url": "/fi/about/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_contact.jpg",
+      "status": 200,
+      "url": "/fi/contact/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_blog.jpg",
+      "status": 200,
+      "url": "/fi/blog/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_blog_all.jpg",
+      "status": 200,
+      "url": "/fi/blog/all/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_newsletter.jpg",
+      "status": 200,
+      "url": "/fi/newsletter/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_privacy_policy.jpg",
+      "status": 200,
+      "url": "/fi/privacy-policy/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_recommendations.jpg",
+      "status": 200,
+      "url": "/fi/recommendations/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_blog_60.jpg",
+      "status": 200,
+      "url": "/fi/blog/60/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_blog_59.jpg",
+      "status": 200,
+      "url": "/fi/blog/59/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_category_artificial_intelligence.jpg",
+      "status": 200,
+      "url": "/fi/category/artificial-intelligence/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/fi_category_kirkkonummi.jpg",
+      "status": 200,
+      "url": "/fi/category/kirkkonummi/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv.jpg",
+      "status": 200,
+      "url": "/sv/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_about.jpg",
+      "status": 200,
+      "url": "/sv/about/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_contact.jpg",
+      "status": 200,
+      "url": "/sv/contact/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_blog.jpg",
+      "status": 200,
+      "url": "/sv/blog/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_blog_all.jpg",
+      "status": 200,
+      "url": "/sv/blog/all/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_newsletter.jpg",
+      "status": 200,
+      "url": "/sv/newsletter/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_privacy_policy.jpg",
+      "status": 200,
+      "url": "/sv/privacy-policy/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_recommendations.jpg",
+      "status": 200,
+      "url": "/sv/recommendations/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_blog_60.jpg",
+      "status": 200,
+      "url": "/sv/blog/60/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_blog_59.jpg",
+      "status": 200,
+      "url": "/sv/blog/59/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_category_artificial_intelligence.jpg",
+      "status": 200,
+      "url": "/sv/category/artificial-intelligence/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/sv_category_kirkkonummi.jpg",
+      "status": 200,
+      "url": "/sv/category/kirkkonummi/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en.jpg",
+      "status": 200,
+      "url": "/en/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_about.jpg",
+      "status": 200,
+      "url": "/en/about/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_contact.jpg",
+      "status": 200,
+      "url": "/en/contact/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_blog.jpg",
+      "status": 200,
+      "url": "/en/blog/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_blog_all.jpg",
+      "status": 200,
+      "url": "/en/blog/all/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_newsletter.jpg",
+      "status": 200,
+      "url": "/en/newsletter/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_privacy_policy.jpg",
+      "status": 200,
+      "url": "/en/privacy-policy/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_recommendations.jpg",
+      "status": 200,
+      "url": "/en/recommendations/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_blog_60.jpg",
+      "status": 200,
+      "url": "/en/blog/60/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_blog_59.jpg",
+      "status": 200,
+      "url": "/en/blog/59/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_category_artificial_intelligence.jpg",
+      "status": 200,
+      "url": "/en/category/artificial-intelligence/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/en_category_kirkkonummi.jpg",
+      "status": 200,
+      "url": "/en/category/kirkkonummi/",
+      "viewport": "mobile"
+    },
+    {
+      "file": "mobile/does_not_exist.jpg",
+      "status": 404,
+      "url": "/does-not-exist/",
+      "viewport": "mobile"
+    }
+  ]
+}
